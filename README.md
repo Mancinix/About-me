@@ -1,5 +1,5 @@
 <!-- 🔷 Banner -->
-<img width="1000" height="350" alt="github-banner" src="https://github.com/user-attachments/assets/2f491f8c-33e5-46ea-bc26-ca3940a1c387" />
+<img width="1536" height="1024" alt="Github" src="https://github.com/user-attachments/assets/36eb7f5d-9b4d-4aab-b0f9-0b79f6abdb5e" />
 
 # 👋 Hi, I'm Joe
 
