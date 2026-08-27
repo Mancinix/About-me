@@ -88,17 +88,8 @@ I specialise in transforming complex datasets into clear, actionable insights. F
 
 ---
 
-## 🔥 Streak Stats
-[![GitHub Streak](https://streak-stats.demolab.com?user=Mancinix&theme=tokyonight-duo&hide_border=true&date_format=j%20M%5B%20Y%5D&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
-
----
-
 ## 🟡 Snake Contribution Game
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="pacman game"/>
 </p>
-
-## 🟡 Galaga Contribution Game
-
-![Galaga Contribution Graph](https://raw.githubusercontent.com/Mancinix/About-me/output/galaga-contribution-graph.svg)   
